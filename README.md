@@ -2,7 +2,7 @@
 
 **Shiken** is pronounced *shee-ken* (試験), Japanese for “test” or “exam.”
 
-A visual test studio for building, organizing, running, and reviewing UI test suites with [Autopilot](https://github.com/devaryakjha/autopilot).
+A visual test studio for building, organizing, running, and reviewing UI test suites with [autopilot](https://github.com/ajinasokan/autopilot).
 
 ## Starting idea
 
